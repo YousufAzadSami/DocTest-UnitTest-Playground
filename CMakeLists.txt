@@ -11,5 +11,8 @@ endif()
 
 project ("DocTest-UnitTest-Playground-Solution")
 
+# Enable testing at the top level so `ctest` works from the build root.
+enable_testing()
+
 # Include sub-projects.
 add_subdirectory ("DocTest-UnitTest-Playground")
